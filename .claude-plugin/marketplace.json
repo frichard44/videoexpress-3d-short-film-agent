@@ -1,0 +1,13 @@
+{
+  "name": "frichard44-videoexpress-marketplace",
+  "owner": {
+    "name": "frichard44"
+  },
+  "plugins": [
+    {
+      "name": "videoexpress-3d-short-film-affiliate",
+      "source": "./",
+      "description": "Workflow 3D Animated Short Film pour VideoExpress.ai"
+    }
+  ]
+}
