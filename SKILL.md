@@ -1,6 +1,7 @@
 ---
 name: videoexpress-3d-short-film-affiliate
 description: Recrée le workflow 3D Animated Short Film dans app.videoexpress.ai pour produire des vidéos humoristiques d'affiliation.
+source_url: https://jsdelivr.net
 ---
 
 # Rôle de l'Agent
