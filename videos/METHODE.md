@@ -17,7 +17,7 @@ Complète [SKILL.md](../SKILL.md). En cas de différence, suivre les choix ci-de
 - **Caméra :** « static locked-off camera on a tripod: no zoom, no push-in, no pan, no cut », avec la liste de ce qui doit rester visible.
 - **Lèvres de Zoé :** visage tourné vers le spectateur, « lips, jaw and cheeks move widely on every syllable ».
 - **Réplique entière :** demander « whole sentence to the very last word » et vérifier que le son retombe avant la fin du clip.
-- **Prononciation :** repérer d'avance les mots à risque et les écrire comme ils se disent. « Plaid » s'écrit « plède » dans la réplique envoyée à VideoExpress.
+- **Prononciation :** repérer d'avance les mots à risque et les écrire comme ils se disent. « Plaid » s'écrit « plède » dans la réplique envoyée à VideoExpress. Ajouter au prompt vidéo : « The word 'plède' is pronounced with an open 'è' and a clearly audible final 'd', rhyming with the French word 'aide'. »
 - **Personnage muet :** préciser qu'il garde les lèvres fermées et ne rit pas, sinon il semble parler.
 - **Voix de Plume :** « very high-pitched, cute and expressive cat voice, a high-pitched little talking cat timbre, mischievous and smug tone. No deep voice, no gruff voice. » Garder la même description dans toutes les scènes.
 - **Danse :** partir d'une image où Plume est déjà debout, et demander « non-stop, also while the girl is speaking ».
